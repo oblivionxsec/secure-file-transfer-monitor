@@ -1,0 +1,9 @@
+{
+  "server": {
+    "ip": "127.0.0.1",
+    "api_port": 5000
+  },
+  "dashboard": {
+    "refresh_seconds": 5
+  }
+}
