@@ -1,0 +1,21 @@
+{
+  "_info": "SFTS — Secure File Transfer Monitoring System",
+  "_note": "Set server.ip to your server machine's IP before deploying agents",
+
+  "server": {
+    "ip"                  : "192.168.1.43",
+    "port"                : 9999,
+    "api_port"            : 8000,
+    "buffer_size"         : 65536,
+    "db_path"             : "db/sfts.db",
+    "offline_fernet_key"  : "l8hqsgFygrhyi3_kf5pn-HQvm7sbGraG0JxLbGKsCeI="
+  },
+
+  "dashboard": {
+    "refresh_seconds": 5
+  },
+
+  "agent": {
+    "extra_watched_dirs": []
+  }
+}
