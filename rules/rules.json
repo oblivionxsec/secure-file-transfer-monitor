@@ -1,0 +1,11 @@
+[
+    {
+        "id": 1,
+        "name": "",
+        "file_type": "",
+        "event": "created",
+        "source": "web",
+        "severity": "low",
+        "ip_scope": "all"
+    }
+]

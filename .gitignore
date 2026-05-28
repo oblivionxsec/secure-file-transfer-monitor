@@ -22,6 +22,13 @@ sdist/
 var/
 wheels/
 share/python-wheels/
+__pycache__/
+*.pyc
+.env
+logs/
+node_modules/
+dist/
+build/
 *.egg-info/
 .installed.cfg
 *.egg
